@@ -4,7 +4,7 @@ Eventually (after we all take a well deserved break) there will be a 1.1 version
 * Having dedicated story folders to make sharing easier
 * Multi Variable operations (this+that)
 * Setting/ini file to control things like text scroll speed
-* Auto saving so you can go back
+* Auto saving so you can go back (Added)
 * A quit feature
 * Cheats to manually read and set values at run time (without having to open up your save file in notepad)
 * Allow you to keep playing if a portal is missing a file instead of just killing your session
